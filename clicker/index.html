@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clicker</title>
+</head>
+<body>
+    <h1>Clicker</h1>
+    <h2>Your count: <span id="counter"></span></h2>
+    <button onclick="addCnt();">Click me</button>
+    <button onclick="resetCnt();">Reset</button>
+
+    <script>
+        var count = 0;
+
+        function updateCnt() {
+            const el = document.getElementById("counter");
+            el.innerHTML = count;
+        }
+        updateCnt();
+
+        function addCnt() {
+            count++;
+            updateCnt();
+        }
+
+        function resetCnt() {
+            console.log(count);
+            count = 0;
+            updateCnt();
+        }
+    </script>
+</body>
+</html>

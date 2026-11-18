@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="cs" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <!-- BEZ TOHOTO ŘÁDKU RESPONZIVITA NA MOBILU NEFUNGUJE -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boxes – cvičení</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+    <style>
+        /* pomocné orámování krabic, ať vidíme, co se děje */
+        .krabice {
+            border: 2px dashed tomato;
+            padding: 1rem;
+            min-height: 80px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="position-fixed bottom-0 end-0 m-3 badge theme-inverse fs-md">
+        <span class="sm:d-none">XS &lt; 576</span>
+        <span class="d-none sm:d-inline md:d-none">SM ≥ 576</span>
+        <span class="d-none md:d-inline lg:d-none">MD ≥ 768</span>
+        <span class="d-none lg:d-inline xl:d-none">LG ≥ 1024</span>
+        <span class="d-none xl:d-inline 2xl:d-none">XL ≥ 1280</span>
+        <span class="d-none 2xl:d-inline">2XL ≥ 1536</span>
+    </div>
+
+    <div class="container">
+        <h1 class="my-5">Boxes – cvičení</h1>
+        <p><a href="index.html">→ Hotový web firmy (úkol 9)</a></p>
+
+        <!-- Úkol 7: skrývání -->
+        <div class="alert theme-warning md:d-none">📱 Jsi na mobilu</div>
+        <div class="alert theme-info d-none lg:d-block">🖥️ Jsi na velkém displeji</div>
+    </div>
+
+    <!-- Úkol 3: kontejnery -->
+    <div class="container"><h2 class="mt-5">Úkol 3: kontejnery</h2></div>
+    <div class="krabice">bez kontejneru</div>
+    <div class="container"><div class="krabice">container</div></div>
+    <div class="container-fluid"><div class="krabice">container-fluid</div></div>
+
+    <div class="container mb-12">
+        <!-- Úkol 4a: třídy na každém sloupci (mobil 1, MD 2, LG 3, XL 4) -->
+        <h2 class="mt-5">Úkol 4a: col-* na sloupcích</h2>
+        <div class="row g-5">
+            <div class="col-12 md:col-6 lg:col-4 xl:col-3"><div class="krabice">1</div></div>
+            <div class="col-12 md:col-6 lg:col-4 xl:col-3"><div class="krabice">2</div></div>
+            <div class="col-12 md:col-6 lg:col-4 xl:col-3"><div class="krabice">3</div></div>
+            <div class="col-12 md:col-6 lg:col-4 xl:col-3"><div class="krabice">4</div></div>
+            <div class="col-12 md:col-6 lg:col-4 xl:col-3"><div class="krabice">5</div></div>
+            <div class="col-12 md:col-6 lg:col-4 xl:col-3"><div class="krabice">6</div></div>
+            <div class="col-12 md:col-6 lg:col-4 xl:col-3"><div class="krabice">7</div></div>
+            <div class="col-12 md:col-6 lg:col-4 xl:col-3"><div class="krabice">8</div></div>
+        </div>
+
+        <!-- Úkol 4b + 4c: kratší cesta přes row-cols-* a mezery g-* -->
+        <h2 class="mt-5">Úkol 4b: row-cols-*</h2>
+        <div class="row row-cols-1 md:row-cols-2 lg:row-cols-3 xl:row-cols-4 g-5">
+            <div class="col"><div class="krabice">1</div></div>
+            <div class="col"><div class="krabice">2</div></div>
+            <div class="col"><div class="krabice">3</div></div>
+            <div class="col"><div class="krabice">4</div></div>
+            <div class="col"><div class="krabice">5</div></div>
+            <div class="col"><div class="krabice">6</div></div>
+            <div class="col"><div class="krabice">7</div></div>
+            <div class="col"><div class="krabice">8</div></div>
+        </div>
+    </div>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,5 +1,7 @@
 # Steam
 
+![Logo Steam](https://logotyp.us/file/steam.svg)
+
 ## Použité barvy
 
 Logo Steamu je tmavě modré až modré s přechodem do světlejší azurové. Oficiální hex kódy nejsou zveřejněné, takže přesné hodnoty jsou přibližné. Nejčastěji uváděná modrá je #1A73E8 (Royal Blue), doplněná tmavou #202124 (Shark) jako podkladem.
@@ -18,3 +20,4 @@ Logo Steamu je tmavě modré až modré s přechodem do světlejší azurové. O
 
 **Logo (absolutní odkaz):** https://logotyp.us/logo/steam/
 (stránka s logem Steamu, ke stažení ve formátu SVG nebo PNG)
+f

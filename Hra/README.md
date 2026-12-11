@@ -54,8 +54,8 @@ Zastaví a vynuluje čas, vynuluje tahy a páry, otočí všechny karty rubem na
 - **Od MD (≥ 768 px):** navbar rozbalený; pexeso má **6 sloupců** (4 řady); počítadla v jednom řádku; pravidla ve 3 sloupcích (`col-md-4`).
  
 ### Wireframy
-![Wireframe desktop](wireframe-desktop.jpg)
-![Wireframe mobil](wireframe-mobil.jpg)
+![Wireframe desktop](wireframe-deskotp.png)
+![Wireframe mobil](wireframe-mobile.png)
  
 ---
  
